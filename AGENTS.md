@@ -12,8 +12,8 @@
 
 ### MyParcel stack
 
-Several `myparcelnl` repositories that have JavaScript or TypeScript code use this
-package. A change to its public API or to a value is a breaking change for them.
+Several TypeScript and JavaScript projects use this package. A changed export or value
+breaks them.
 
 | Repository                                                      | What this project uses it for |
 | --------------------------------------------------------------- | ----------------------------- |
