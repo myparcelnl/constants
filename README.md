@@ -3,7 +3,9 @@
 [![npm](https://img.shields.io/npm/v/@myparcel-dev/constants?labelColor=27272A&logoColor=FFFFFF&style=for-the-badge&color=CC3534&logo=npm)](https://www.npmjs.com/package/@myparcel-dev/constants/)
 [![GitHub release (latest by date)](https://img.shields.io/github/v/release/myparcelnl/constants?labelColor=27272A&style=for-the-badge)](https://github.com/myparcelnl/constants/releases)
 
-This package contains various constant values used in the MyParcel ecosystem.
+Constant values for the MyParcel API, such as the IDs and names of carriers, package types
+and delivery types, plus country codes and state codes. Use it in a project that works with
+the MyParcel API, so that you do not write these values yourself.
 
 ## Installation
 
@@ -16,13 +18,11 @@ yarn add @myparcel-dev/constants
 pnpm add @myparcel-dev/constants
 ```
 
+## Usage
+
+See "Using constants" in the
+[documentation of the JavaScript SDK](https://developer.myparcel.nl/documentation/51.javascript-sdk.html).
+
 ## Contributing
 
-Requirements:
-
-- Node.js 24, version 24.21 or later
-- pnpm 12, version 12.11 or later
-- No Volta on your machine. Its `yarn` does not go through corepack, so the `packageManager` field in `package.json`
-  does not stop it.
-
-Install the dependencies with `pnpm install`, build with `pnpm build` and run the tests with `pnpm test`.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before you open an issue or a pull request.
